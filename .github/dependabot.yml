@@ -1,17 +1,40 @@
 # Dependabot 設定
 # - github-actions: SHA ピン留めしたワークフローを週次で更新追従する（#138）
 # - bundler: Gemfile.lock を週次で更新追従する
+#
+# 他のリポジトリ（isshi-nyukon など）の設定にそろえている。
+# - schedule: 確認は毎週月曜 9:00（日本時間）。曜日・時刻・タイムゾーンを明示して、PR が来る時間帯を固定する
+# - open-pull-requests-limit: 同時に開く更新 PR は最大 5 件までに抑える
+# - cooldown（default-days: 3）: 公開から 3 日以内の版は通常の更新（version updates）の対象外にする。
+#   公開直後の版は、不具合の取り下げ（yank）や、乗っ取られたパッケージ・悪意ある版が見つかって
+#   削除されることがあるため、少し待ってから取り込む。
+#   セキュリティ更新（security updates）はこの待機の対象外（待機がかからない）。ただし下の ignore 設定や
+#   セキュリティ更新 PR の同時オープン数の上限は引き続き適用されるため、必ず PR が作られるわけではない。
+# - groups（更新のまとめ）は使わない。まとめた PR が開いている間は major の更新 PR が作られない
+#   不具合（dependabot-core#16113）があるため。
 version: 2
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Tokyo"
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 3
 
   - package-ecosystem: "bundler"
     directory: "/"
     schedule:
       interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Tokyo"
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 3
     ignore:
       # json 3.0+ は create_additions を含む未知オプションで ArgumentError を送出するようになり、
       # 本番の bin/rails db:migrate 起動時に落ちる回帰が発生した。Gemfile で "< 3" に固定している
