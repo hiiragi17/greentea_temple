@@ -91,9 +91,12 @@ gem 'meta-tags'
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # image_processing 2.0+ は mini_magick/ruby-vips が soft dependency 化されたため、
-# carrierwave 経由の間接依存に任せず明示的にバージョンを固定する（未固定だと
-# ActiveStorage 起動時に vips gem の LoadError が発生する。#279 対応）
-gem "image_processing", "~> 1.2"
+# carrierwave 経由の間接依存に任せず明示的に依存を宣言する（未宣言だと
+# ActiveStorage 起動時に vips gem の LoadError が発生する。#279 対応）。
+# 1.x は GHSA-jm85-wxjw-3vv5 / GHSA-v99p-m5vm-fqqc（CRITICAL）の影響を受けるため 2.0.3 以上を使う。
+# mini_magick は上で宣言済み。ruby-vips は libvips（Dockerfile で導入済み）に依存する。
+gem "image_processing", "~> 2.0", ">= 2.0.3"
+gem "ruby-vips"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
