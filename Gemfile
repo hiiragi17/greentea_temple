@@ -94,9 +94,9 @@ gem 'meta-tags'
 # carrierwave 経由の間接依存に任せず明示的に依存を宣言する（未宣言だと
 # ActiveStorage 起動時に vips gem の LoadError が発生する。#279 対応）。
 # 1.x は GHSA-jm85-wxjw-3vv5 / GHSA-v99p-m5vm-fqqc（CRITICAL）の影響を受けるため 2.0.3 以上を使う。
-# mini_magick は上で宣言済み。ruby-vips は libvips（Dockerfile で導入済み）に依存する。
+# mini_magick は上で宣言済み。ruby-vips は libvips（Dockerfile で導入済み）に依存するが、CI など libvips の無い環境でも起動できるよう起動時の require はしない（require: false）。
 gem "image_processing", "~> 2.0", ">= 2.0.3"
-gem "ruby-vips"
+gem "ruby-vips", require: false
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
