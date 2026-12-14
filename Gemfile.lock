@@ -308,7 +308,7 @@ GEM
     regexp_parser (2.13.4)
     reline (0.7.0)
       io-console (~> 0.5)
-    rexml (3.4.4)
+    rexml (3.4.5)
     rspec-core (3.13.7)
       rspec-support (~> 3.13.0)
     rspec-expectations (3.13.6)
@@ -425,7 +425,7 @@ DEPENDENCIES
   rails (~> 8.1.4)
   rails-i18n
   ransack (~> 6.1)
-  rexml (~> 3.2, >= 3.2.5)
+  rexml (~> 3.4)
   rspec-rails
   rubocop
   rubocop-rails
