@@ -47,7 +47,7 @@ gem 'rack-attack'
 gem 'jsonapi-serializer', '~> 2.2'
 
 # JWT for API authentication (#115)
-gem 'jwt', '~> 3.3'
+gem 'jwt', '~> 3.4'
 
 # Localization
 gem 'rails-i18n'
