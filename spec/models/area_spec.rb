@@ -31,8 +31,8 @@ RSpec.describe Area, type: :model do
   end
 
   describe 'ransackable allowlist' do
-    it 'allowlists id and name for attributes' do
-      expect(described_class.ransackable_attributes).to match_array(%w[id name])
+    it 'allowlists id, name and name_en for attributes' do
+      expect(described_class.ransackable_attributes).to match_array(%w[id name name_en])
     end
 
     it 'allowlists no associations' do
