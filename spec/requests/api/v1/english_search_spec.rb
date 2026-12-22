@@ -17,7 +17,7 @@ RSpec.describe 'Api::V1 English search', type: :request do
                      address_en: 'Byodoin Street', access_en: 'Keihan Line')
       end
 
-      before { create(spot, name: '祇園の一軒', name_en: 'Gion House') }
+      let!(:other) { create(spot, name: '祇園の一軒', name_en: 'Gion House') }
 
       %w[name description address access].zip(%w[Uji Stone Byodoin Keihan]).each do |column, keyword|
         it "searches #{column}_en" do
@@ -26,14 +26,17 @@ RSpec.describe 'Api::V1 English search', type: :request do
       end
 
       it 'searches Japanese and English columns together with multiple keywords' do
+        create(spot, name: '嵐山の一軒', name_en: 'Arashiyama House')
         q = { 'name_or_name_en_cont_any' => 'Uji 祇園' }
 
-        expect(ids(config[:path], config[:root], q).size).to eq(2)
+        expect(ids(config[:path], config[:root], q)).to contain_exactly(target.id, other.id)
       end
 
       it "searches #{config[:association]} by English name" do
         taxonomy = create(config[:taxonomy], name: '分類', name_en: 'Parfait')
         create(config[:join], spot => target, config[:taxonomy] => taxonomy)
+        unrelated = create(config[:taxonomy], name: '別分類', name_en: 'Matcha')
+        create(config[:join], spot => other, config[:taxonomy] => unrelated)
 
         q = { "#{config[:association]}_name_or_#{config[:association]}_name_en_cont" => 'Parfait' }
 
