@@ -31,7 +31,7 @@ class Greentea < ApplicationRecord
   end
 
   def self.ransackable_attributes(_auth_object = nil)
-    %w[name description address access]
+    %w[name description address access name_en description_en address_en access_en]
   end
 
   def self.ransackable_associations(_auth_object = nil)

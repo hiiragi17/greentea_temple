@@ -64,8 +64,8 @@ RSpec.describe Greentea, type: :model do
   end
 
   describe 'ransackable allowlist' do
-    it 'allowlists name / description / address / access for attributes' do
-      expect(described_class.ransackable_attributes).to match_array(%w[name description address access])
+    it 'allowlists Japanese and English columns for attributes' do
+      expect(described_class.ransackable_attributes).to match_array(%w[name description address access name_en description_en address_en access_en])
     end
 
     it 'allowlists genres / greentea_genres for associations' do
