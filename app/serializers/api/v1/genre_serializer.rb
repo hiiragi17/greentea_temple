@@ -3,7 +3,9 @@ module Api
     class GenreSerializer
       include JSONAPI::Serializer
 
-      attributes :name
+      attribute :name do |obj|
+        obj.localized(:name)
+      end
     end
   end
 end

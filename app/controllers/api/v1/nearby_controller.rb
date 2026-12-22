@@ -28,7 +28,7 @@ module Api
                   .by_distance(origin: origin)
                   .limit(MAX_RESULTS)
                   .load
-        serialized = serializer.new(records, params: { origin: origin }).serializable_hash
+        serialized = serialize_with_locale(serializer, records, { origin: origin })
         flatten_serialized(serialized[:data])
       end
 

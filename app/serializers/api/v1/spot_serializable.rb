@@ -7,10 +7,16 @@ module Api
         name description address access phone_number business_hours holiday
         homepage latitude longitude img
       ].freeze
+      # ?locale に応じて翻訳列（*_en）の値へ切り替える属性。
+      TRANSLATABLE_ATTRIBUTES = %i[name description address access business_hours holiday].freeze
 
       def self.included(base)
         base.include JSONAPI::Serializer
-        base.attributes(*SPOT_ATTRIBUTES)
+        SPOT_ATTRIBUTES.each do |name|
+          next base.attribute(name) unless TRANSLATABLE_ATTRIBUTES.include?(name)
+
+          base.attribute(name) { |obj| obj.localized(name) }
+        end
       end
     end
   end

@@ -7,7 +7,7 @@ module Api
 
       # ジャンル / エリアの { id:, name: } 配列
       def taxonomies(records)
-        records.map { |record| { id: record.id, name: record.name } }
+        records.map { |record| { id: record.id, name: record.localized(:name) } }
       end
 
       def comments(comments, current_user_id)
