@@ -52,13 +52,18 @@ class TranslationDrafts
   def import_entry(entry)
     label = "#{entry['type']}##{entry['id']}"
     model, fields = TARGETS[entry['type']]
-    record = model&.find_by(id: entry['id'])
+    # 行ロックを取ってから判定し、判定から書き込みまでの間に他の更新が入らないようにする。
+    scope = @apply ? model&.lock : model
+    record = scope&.find_by(id: entry['id'])
     return skip(label, 'レコードがありません') unless record
 
     changes = changes_for(label, record, fields, entry)
     return if changes.empty?
 
-    record.update!(changes) if @apply
+    # 確認のみでも検証し、書き込みで失敗するレコードを先に見つける。
+    record.assign_attributes(changes)
+    record.validate!
+    record.save! if @apply
     @result.updates << [label, changes]
   end
 
@@ -66,15 +71,16 @@ class TranslationDrafts
     entry.fetch('en').each_with_object({}) do |(field, text), changes|
       next if text.blank?
 
-      reason = rejection(record, fields, field, entry.fetch('source'))
+      reason = rejection(record, fields, field, text, entry.fetch('source'))
       next skip("#{label} #{field}", reason) if reason
 
       changes["#{field}_en"] = text
     end
   end
 
-  def rejection(record, fields, field, source)
+  def rejection(record, fields, field, text, source)
     return '対象外の項目です' unless fields.include?(field)
+    return '訳が文字列ではありません' unless text.is_a?(String)
     return '出力後に日本語が変わっています' unless record[field] == source[field]
 
     '英語が入力済みです' if record["#{field}_en"].present? && !@overwrite

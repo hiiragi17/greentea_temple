@@ -69,6 +69,32 @@ RSpec.describe TranslationDrafts do
       expect(genre.reload.name_en).to be_nil
     end
 
+    it 'skips drafts that are not strings' do
+      result = described_class.new([entry(draft: ['Parfait']), entry(draft: { 'a' => 'b' })], apply: true).import
+
+      expect(result.skipped.size).to eq(2)
+      expect(genre.reload.name_en).to be_nil
+    end
+
+    it 'reports an invalid record in check mode too' do
+      temple = create(:temple)
+      temple.update_column(:description, '') # rubocop:disable Rails/SkipsModelValidations
+      broken = { 'type' => 'temples', 'id' => temple.id, 'source' => { 'name' => temple.name }, 'en' => { 'name' => 'X' } }
+
+      expect { described_class.new([broken]).import }.to raise_error(ActiveRecord::RecordInvalid)
+    end
+
+    it 'locks the row before checking it when applying' do
+      queries = []
+      subscriber = ->(*, payload) { queries << payload[:sql] }
+
+      ActiveSupport::Notifications.subscribed(subscriber, 'sql.active_record') do
+        described_class.new([entry], apply: true).import
+      end
+
+      expect(queries).to include(a_string_matching(/FROM "genres".*FOR UPDATE/))
+    end
+
     it 'rolls everything back when one record fails to save' do
       temple = create(:temple)
       temple.update_column(:description, '') # rubocop:disable Rails/SkipsModelValidations
