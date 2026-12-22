@@ -31,20 +31,25 @@
 
 ## 手順
 
-取り込み先と同じ DB から書き出す（レコードは `id` で対応させる）。
-本番（Neon）に対して実行する場合は、接続文字列を `DATABASE_URL` に指定する。
+GitHub の Actions タブにある **Translations** を `main` で手動実行する（`Run workflow`）。
+本番（Neon）への接続にはデプロイ用の `secrets.DATABASE_URL` を使うので、接続文字列を手元に持つ必要はない。
 
-```bash
-# 1. 英語欄が空の項目を書き出す
-bin/rails translations:export OUT=tmp/translations.json
-# 2. AI に下訳を作ってもらい、tmp/translations.json を上書き保存する
-# 3. 内容を確認する（DB は書き換わらない）
-bin/rails translations:import FILE=tmp/translations.json
-# 4. 書き込む
-bin/rails translations:import FILE=tmp/translations.json APPLY=1
-```
+1. `mode: export` で実行し、成果物 `translations` をダウンロードする（英語欄が空の項目が入っている。保持は 7 日）
+2. AI に下訳を作ってもらい、`db/translations/translations.json` として保存し、PR を作って `main` にマージする
+3. `mode: check`（既定）で実行し、ログで更新とスキップの件数・項目を確認する（DB は書き換わらない）
+4. `mode: apply` で実行して書き込む
 
 - `en` が空の項目は取り込まない
-- 英語が入力済みの欄は上書きしない（上書きするときは `OVERWRITE=1`）
+- 英語が入力済みの欄は上書きしない（上書きするときは `overwrite` にチェックする）
 - 書き出した後に日本語が変わった欄は取り込まない（書き出し直す）
 - 1 件でも保存に失敗すると、全件を取り消す
+- このリポジトリは公開なので、下訳の JSON と成果物は他の人からも見える（元のスポット情報は公開中のもの）
+- リポジトリへの書き込み権限がある人は、この workflow を実行できる
+
+手元の DB で試すときは次のタスクを直接実行する。
+
+```bash
+bin/rails translations:export OUT=tmp/translations.json
+bin/rails translations:import FILE=tmp/translations.json          # 確認のみ
+bin/rails translations:import FILE=tmp/translations.json APPLY=1  # 書き込む（OVERWRITE=1 で上書き）
+```
