@@ -2,6 +2,8 @@ module Api
   module V1
     module Admin
       class TemplesController < BaseController
+        include NearbySpotLookup
+
         def create
           temple = Temple.new(temple_params)
           if temple.save
@@ -50,14 +52,6 @@ module Api
               current_user_id: current_user.id
             }
           )
-        end
-
-        def nearby_greenteas_for(temple)
-          return [] unless temple.latitude && temple.longitude
-
-          Greentea
-            .within(1.5, origin: [temple.latitude, temple.longitude])
-            .by_distance(origin: [temple.latitude, temple.longitude])
         end
       end
     end

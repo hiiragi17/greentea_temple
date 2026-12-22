@@ -1,6 +1,8 @@
 module Api
   module V1
     class TemplesController < BaseController
+      include NearbySpotLookup
+
       def index
         scope = Temple.includes(:areas).ransack(normalize_ransack_params(params[:q])).result(distinct: true).order(:id)
         paginated = paginate(scope).load
@@ -38,14 +40,6 @@ module Api
         return false unless current_user
 
         current_user.temple_likes.exists?(temple_id: temple_id)
-      end
-
-      def nearby_greenteas_for(temple)
-        return [] unless temple.latitude && temple.longitude
-
-        Greentea
-          .within(1.5, origin: [temple.latitude, temple.longitude])
-          .by_distance(origin: [temple.latitude, temple.longitude])
       end
     end
   end
