@@ -1,10 +1,7 @@
 module Api
   module V1
     class GreenteaDetailSerializer
-      include JSONAPI::Serializer
-
-      attributes :name, :description, :address, :access, :business_hours,
-                 :holiday, :phone_number, :homepage, :latitude, :longitude, :img
+      include SpotSerializable
 
       attribute :closed do |obj|
         obj.closed == 1
@@ -19,28 +16,15 @@ module Api
       end
 
       attribute :genres do |obj|
-        obj.genres.map { |g| { id: g.id, name: g.name } }
+        SpotPayloads.taxonomies(obj.genres)
       end
 
       attribute :comments do |obj, params|
-        obj.greenteacomments.sort_by(&:created_at).map do |comment|
-          {
-            id: comment.id,
-            body: comment.body,
-            created_at: comment.created_at,
-            owned_by_current_user: params[:current_user_id].present? &&
-              comment.user_id == params[:current_user_id],
-            user: { id: comment.user_id, name: comment.user&.name }
-          }
-        end
+        SpotPayloads.comments(obj.greenteacomments, params[:current_user_id])
       end
 
       attribute :nearby_temples do |obj, params|
-        nearby = params[:nearby_temples] || []
-        serializer_params = {}
-        serializer_params[:origin] = [obj.latitude, obj.longitude] if obj.latitude && obj.longitude
-        serialized = NearbyTempleSerializer.new(nearby, params: serializer_params).serializable_hash[:data] || []
-        serialized.map { |d| { id: d[:id].to_i, **d[:attributes] } }
+        SpotPayloads.nearby(NearbyTempleSerializer, params[:nearby_temples], obj)
       end
     end
   end

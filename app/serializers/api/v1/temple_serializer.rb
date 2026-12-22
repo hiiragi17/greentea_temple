@@ -1,13 +1,10 @@
 module Api
   module V1
     class TempleSerializer
-      include JSONAPI::Serializer
-
-      attributes :name, :description, :address, :access, :phone_number,
-                 :business_hours, :holiday, :homepage, :latitude, :longitude, :img
+      include SpotSerializable
 
       attribute :areas do |obj|
-        obj.areas.map { |a| { id: a.id, name: a.name } }
+        SpotPayloads.taxonomies(obj.areas)
       end
 
       attribute :likes_count do |obj, params|
