@@ -9,6 +9,7 @@ module Api
       ].freeze
       # ?locale に応じて翻訳列（*_en）の値へ切り替える属性。
       TRANSLATABLE_ATTRIBUTES = %i[name description address access business_hours holiday].freeze
+      ENGLISH_ATTRIBUTES = TRANSLATABLE_ATTRIBUTES.map { |name| :"#{name}_en" }.freeze
 
       def self.included(base)
         base.include JSONAPI::Serializer
