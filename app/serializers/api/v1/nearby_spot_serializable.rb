@@ -4,7 +4,8 @@ module Api
     module NearbySpotSerializable
       def self.included(base)
         base.include JSONAPI::Serializer
-        base.attributes :name, :latitude, :longitude
+        base.attribute(:name) { |obj| obj.localized(:name) }
+        base.attributes :latitude, :longitude
 
         base.attribute :distance_meters do |obj, params|
           NearbySpotSerializable.distance_meters(obj, params[:origin])

@@ -95,7 +95,7 @@ module Api
       end
 
       def render_route_detail(route, status: :ok)
-        serialized = RouteDetailSerializer.new(route).serializable_hash
+        serialized = serialize_with_locale(RouteDetailSerializer, route, {})
         render json: { data: flatten_one(serialized[:data]) }, status: status
       end
 
