@@ -119,6 +119,17 @@ RSpec.describe 'Api::V1::CurrentUser', type: :request do
         expect(user.reload.name).to eq('抹茶ファン1号')
       end
 
+      it 'keeps the validation message in Japanese even when ?locale=en is given' do
+        token = JwtService.encode(user_id: user.id)
+
+        patch '/api/v1/current_user', params: { user: { name: '' }, locale: 'en' }, headers: auth_header(token)
+        message_with_en = response.parsed_body['error']
+        patch '/api/v1/current_user', params: { user: { name: '' } }, headers: auth_header(token)
+
+        expect(response).to have_http_status(:unprocessable_entity)
+        expect(message_with_en).to eq(response.parsed_body['error'])
+      end
+
       it 'returns 400 when the user param is missing' do
         token = JwtService.encode(user_id: user.id)
 

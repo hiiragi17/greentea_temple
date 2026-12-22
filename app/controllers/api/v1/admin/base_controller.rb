@@ -12,6 +12,11 @@ module Api
 
         private
 
+        # 管理 API は常に生の値（日本語列 + *_en 列）を返す。?locale の影響を受けさせない。
+        def request_locale
+          I18n.default_locale
+        end
+
         def render_unprocessable(record)
           render json: { errors: record.errors.messages }, status: :unprocessable_entity
         end

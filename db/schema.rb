@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.1].define(version: 2026_11_28_090000) do
+ActiveRecord::Schema[7.1].define(version: 2026_12_22_090000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "plpgsql"
 
@@ -18,6 +18,7 @@ ActiveRecord::Schema[7.1].define(version: 2026_11_28_090000) do
     t.string "name", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "name_en"
   end
 
   create_table "authentications", force: :cascade do |t|
@@ -33,6 +34,7 @@ ActiveRecord::Schema[7.1].define(version: 2026_11_28_090000) do
     t.string "name", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "name_en"
   end
 
   create_table "greentea_genres", force: :cascade do |t|
@@ -79,6 +81,12 @@ ActiveRecord::Schema[7.1].define(version: 2026_11_28_090000) do
     t.string "holiday"
     t.float "latitude"
     t.float "longitude"
+    t.string "name_en"
+    t.text "description_en"
+    t.string "address_en"
+    t.string "access_en"
+    t.string "business_hours_en"
+    t.string "holiday_en"
   end
 
   create_table "route_spots", force: :cascade do |t|
@@ -145,6 +153,12 @@ ActiveRecord::Schema[7.1].define(version: 2026_11_28_090000) do
     t.string "img"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "name_en"
+    t.text "description_en"
+    t.string "address_en"
+    t.string "access_en"
+    t.string "business_hours_en"
+    t.string "holiday_en"
   end
 
   create_table "users", force: :cascade do |t|
