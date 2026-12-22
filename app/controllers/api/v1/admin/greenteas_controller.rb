@@ -34,17 +34,19 @@ module Api
           permitted = params.require(:greentea).permit(
             :name, :description, :address, :access, :phone_number,
             :business_hours, :holiday, :homepage, :closed, :img,
-            :latitude, :longitude, genre_ids: []
+            :latitude, :longitude,
+            :name_en, :description_en, :address_en, :access_en, :business_hours_en, :holiday_en,
+            genre_ids: []
           )
           permitted[:closed] = normalize_closed(permitted[:closed]) if permitted.key?(:closed)
           permitted
         end
 
-        # 作成・更新の戻りは読み取り系の詳細契約（GreenteaDetailSerializer）と同形にする。
+        # 作成・更新の戻りは読み取り系の詳細契約（GreenteaDetailSerializer）に *_en 列を足した形にする。
         def render_greentea(greentea, status: :ok)
           render_resource(
             greentea,
-            serializer: GreenteaDetailSerializer,
+            serializer: AdminGreenteaDetailSerializer,
             root: :greentea,
             status: status,
             serializer_params: {

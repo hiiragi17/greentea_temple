@@ -34,15 +34,17 @@ module Api
           params.require(:temple).permit(
             :name, :description, :address, :access, :phone_number,
             :business_hours, :holiday, :homepage, :img,
-            :latitude, :longitude, area_ids: []
+            :latitude, :longitude,
+            :name_en, :description_en, :address_en, :access_en, :business_hours_en, :holiday_en,
+            area_ids: []
           )
         end
 
-        # 作成・更新の戻りは読み取り系の詳細契約（TempleDetailSerializer）と同形にする。
+        # 作成・更新の戻りは読み取り系の詳細契約（TempleDetailSerializer）に *_en 列を足した形にする。
         def render_temple(temple, status: :ok)
           render_resource(
             temple,
-            serializer: TempleDetailSerializer,
+            serializer: AdminTempleDetailSerializer,
             root: :temple,
             status: status,
             serializer_params: {
