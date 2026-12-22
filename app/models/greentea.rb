@@ -1,4 +1,6 @@
 class Greentea < ApplicationRecord
+  include Localizable
+
   # enum closed: { open: 0, close: 1 }
 
   geocoded_by :address

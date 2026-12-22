@@ -5,6 +5,9 @@ module Api
       class BaseController < Api::V1::BaseController
         before_action :require_admin!
 
+        # 管理 API は常に生の値（日本語列 + *_en 列）を返す。locale の影響を受けさせない。
+        skip_around_action :with_request_locale
+
         # latitude/longitude のような NOT NULL カラムを欠いた作成・更新は DB 例外になる。
         # 既存 Web フローの geocode（after_validation でカラムを埋める）を壊さないよう
         # モデルへ presence 検証を足さず、API 層で 422 に変換する。

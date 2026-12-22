@@ -1,4 +1,6 @@
 class Genre < ApplicationRecord
+  include Localizable
+
   has_many :greentea_genres, dependent: :destroy
   has_many :greenteas, through: :greentea_genres
 

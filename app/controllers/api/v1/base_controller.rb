@@ -3,9 +3,12 @@ module Api
     class BaseController < ActionController::API
       DEFAULT_PER_PAGE = 15
       MAX_PER_PAGE = 100
+      # `?locale=` で指定できる表示言語。それ以外・未指定は既定（ja）。
+      SUPPORTED_LOCALES = %w[ja en].freeze
 
       prepend_before_action :set_no_store_cache_headers
       before_action :set_default_format
+      around_action :with_request_locale
 
       rescue_from ActiveRecord::RecordNotFound, with: :render_not_found
       rescue_from ActionController::ParameterMissing, with: :render_bad_request
@@ -36,6 +39,16 @@ module Api
       end
 
       private
+
+      # Accept-Language ではなく明示的なクエリで切り替える（SSR の fetch / SWR のキャッシュと相性が良いため）。
+      def with_request_locale(&)
+        I18n.with_locale(request_locale, &)
+      end
+
+      def request_locale
+        requested = params[:locale].to_s
+        SUPPORTED_LOCALES.include?(requested) ? requested.to_sym : I18n.default_locale
+      end
 
       def authenticate_with_token
         token = bearer_token

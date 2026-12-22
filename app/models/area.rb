@@ -1,4 +1,6 @@
 class Area < ApplicationRecord
+  include Localizable
+
   has_many :temple_areas, dependent: :destroy
   has_many :temples, through: :temple_areas
 
