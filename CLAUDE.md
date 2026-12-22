@@ -33,6 +33,7 @@ bin/rails server -p 3001          # API 開発時はフロント (Next.js: 3000)
 bundle exec rspec                 # 全テスト
 bundle exec rspec spec/requests   # API request spec のみ
 bundle exec rubocop
+bin/rails translations:export     # 英語欄の下訳（手順と表記ルールは docs/translation-guide.md）
 ```
 
 ## 必須環境変数
