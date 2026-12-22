@@ -4,6 +4,11 @@ module Api
       class GreenteasController < BaseController
         include NearbySpotLookup
 
+        # 編集フォーム用。公開の詳細と違い、日本語の列と *_en 列を両方そのまま返す。
+        def show
+          render_greentea(Greentea.find(params[:id]))
+        end
+
         def create
           greentea = Greentea.new(greentea_params)
           if greentea.save
@@ -42,7 +47,7 @@ module Api
           permitted
         end
 
-        # 作成・更新の戻りは読み取り系の詳細契約（GreenteaDetailSerializer）に *_en 列を足した形にする。
+        # 取得・作成・更新の戻りは読み取り系の詳細契約（GreenteaDetailSerializer）に *_en 列を足した形にする。
         def render_greentea(greentea, status: :ok)
           render_resource(
             greentea,
