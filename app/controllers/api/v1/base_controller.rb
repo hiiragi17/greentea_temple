@@ -8,7 +8,6 @@ module Api
 
       prepend_before_action :set_no_store_cache_headers
       before_action :set_default_format
-      around_action :with_request_locale
 
       rescue_from ActiveRecord::RecordNotFound, with: :render_not_found
       rescue_from ActionController::ParameterMissing, with: :render_bad_request
@@ -40,6 +39,8 @@ module Api
 
       private
 
+      # 表示言語は serializer の評価中だけ切り替える。アクション全体を包むと、コントローラーが
+      # errors.full_messages などで組み立てるバリデーション文言まで ?locale=en で変わってしまう。
       # Accept-Language ではなく明示的なクエリで切り替える（SSR の fetch / SWR のキャッシュと相性が良いため）。
       def with_request_locale(&)
         I18n.with_locale(request_locale, &)
@@ -48,6 +49,10 @@ module Api
       def request_locale
         requested = params[:locale].to_s
         SUPPORTED_LOCALES.include?(requested) ? requested.to_sym : I18n.default_locale
+      end
+
+      def serialize_with_locale(serializer, subject, serializer_params)
+        with_request_locale { serializer.new(subject, params: serializer_params).serializable_hash }
       end
 
       def authenticate_with_token
@@ -116,7 +121,7 @@ module Api
       end
 
       def render_collection(records, serializer:, root: :data, serializer_params: {})
-        serialized = serializer.new(records.to_a, params: serializer_params).serializable_hash
+        serialized = serialize_with_locale(serializer, records.to_a, serializer_params)
         render json: {
           root => flatten_serialized(serialized[:data]),
           meta: pagination_meta(records)
@@ -124,7 +129,7 @@ module Api
       end
 
       def render_resource(record, serializer:, root: :data, serializer_params: {}, status: :ok)
-        serialized = serializer.new(record, params: serializer_params).serializable_hash
+        serialized = serialize_with_locale(serializer, record, serializer_params)
         render json: { root => flatten_serialized(serialized[:data]) }, status: status
       end
 
@@ -133,7 +138,7 @@ module Api
       # NOTE: 全件をメモリにロードするため、件数の少ない参照リスト専用。
       #       大量データを持つテーブルには使わないこと（一覧は render_collection を使う）。
       def render_full_collection(records, serializer:, root: :data, serializer_params: {})
-        serialized = serializer.new(records.to_a, params: serializer_params).serializable_hash
+        serialized = serialize_with_locale(serializer, records.to_a, serializer_params)
         render json: { root => flatten_serialized(serialized[:data]) }
       end
 
