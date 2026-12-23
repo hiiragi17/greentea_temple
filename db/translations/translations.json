@@ -1866,7 +1866,7 @@
       "name": "Jonangu Shrine",
       "description": "A shrine widely revered as the “great shrine of hoyoke (protection from unlucky directions)”, which removes worries about moving house, construction work and the layout of a home. People come from all over Japan to pray for a harmonious family, protection from misfortune and road safety, and to have their cars blessed. Customs of receiving purifying sand for the home and hoyoke talismans against misfortune from unlucky directions have been handed down since old times. The shrine garden, known for its Kyokusui-no-Utage (poetry party by a winding stream), is colored by seasonal flowers such as weeping plum blossoms, camellias, cherry blossoms, wisteria and autumn leaves.",
       "address": "7 Nakajima Tobarikyu-cho, Fushimi-ku, Kyoto",
-      "access": "About 15 min walk from Takeda Station (Subway / Kintetsu)\nGet off at the Jonangu Higashiguchi stop (city bus or Keihan bus)\nGet off at the Aburanokoji Jonangu stop (R'EX bus; on Saturdays, Sundays and holidays, near the Jonangu stop)",
+      "access": "About 15 min walk from Takeda Station (Subway / Kintetsu)\nGet off at the Jonangu Higashiguchi stop (city bus or Keihan bus)\nGet off at the Aburanokoji Jonangu stop (R'EX bus; on Saturdays, Sundays and holidays, get off at the Jonangu stop, right by the shrine)",
       "business_hours": "Grounds: open at all times\nShrine garden: 9:00–16:30 (last entry 16:00)",
       "holiday": "None"
     }
@@ -3092,7 +3092,7 @@
       "address": "11 Hanazono Teranonaka-cho, Ukyo-ku, Kyoto",
       "access": "About 20 min walk from JR Hanazono Station\nAbout 5 min walk from the Myoshinji Kitamon-mae or Myoshinji-mae city bus stop\nAbout 10 min walk from the Myoshinji-mae Kyoto Bus stop",
       "business_hours": "9:00–17:00 (until 16:30 in winter)",
-      "holiday": "January 2 (once or twice a year when there is a memorial service)"
+      "holiday": "January 2; also closed once or twice a year when there is a memorial service"
     }
   },
   {
@@ -3162,7 +3162,7 @@
       "name": "Genko-an Temple",
       "description": "A Soto Zen temple in Takagamine, with the full name Takagamine-san Hojurin Genko-an. It was founded in 1346 by Tetto Kokushi, the second abbot of Daitoku-ji, and in 1694 Zen master Manzan Dohaku of Daijo-ji in Kaga revived it and changed it to the Soto sect. It is known for the views of the garden through the round “Window of Enlightenment” and the square “Window of Confusion” in the main hall, and is popular for its autumn leaves. The ceiling is a “blood ceiling” said to be a remnant of Fushimi Castle.",
       "address": "47 Takagamine Kita Takagamine-cho, Kita-ku, Kyoto",
-      "access": "About 1 min walk from the Takagamine Genkoan-mae city bus stop (Kita routes 1 and 6)",
+      "access": "About 1 min walk from the Takagamine Genkoan-mae city bus stop (route Kita 1 or route 6)",
       "business_hours": "9:00–17:00 (last entry 16:30)",
       "holiday": "None (viewing may be suspended during memorial services)"
     }
@@ -4000,7 +4000,7 @@
     },
     "en": {
       "name": "Konoshima Nimasu Amaterumitama Shrine (Kaiko-no-Yashiro)",
-      "description": "An ancient shrine in Uzumasa, affectionately known as “Kaiko-no-Yashiro” (Silkworm Shrine). The name comes from the Kokai Shrine in its grounds, which enshrines a deity of sericulture and weaving, and it is regarded as connected with the Hata clan, who developed this area. In the Motomitsu-no-Ike pond west of the main hall stands a rare “three-pillar torii” with three pillars forming an equilateral triangle, counted as one of the “Three Unusual Torii of Kyoto”. Its founding is very old, and it has been revered as the guardian deity of weaving and dyeing.",
+      "description": "An ancient shrine in Uzumasa, affectionately known as “Kaiko-no-Yashiro” (Silkworm Shrine). The name comes from the Kokai Shrine in its grounds, which enshrines a deity of sericulture and weaving, and it is regarded as connected with the Hata clan, who developed this area. In the Mototadasu-no-Ike pond west of the main hall stands a rare “three-pillar torii” with three pillars forming an equilateral triangle, counted as one of the “Three Unusual Torii of Kyoto”. Its founding is very old, and it has been revered as the guardian deity of weaving and dyeing.",
       "address": "Uzumasa Morigahigashi-cho, Ukyo-ku, Kyoto",
       "access": "About 5 min walk from Uzumasa-Tenjingawa subway station",
       "business_hours": "-",
