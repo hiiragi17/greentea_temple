@@ -40,7 +40,7 @@
     },
     "en": {
       "name": "Itoh Kyuemon Uji Main Store & Café",
-      "description": "Founded in 1834. The aroma of tea greets you as you pass through the white noren curtain. Enjoy seasonal limited matcha parfaits and plates, including the “Itoh Kyuemon Parfait”, made with plenty of traditional stone-milled matcha. Zenzai, ice cream and anmitsu are also served. Kakigori (shaved ice) and kuzu-yu are seasonal.",
+      "description": "Founded in 1832. The aroma of tea greets you as you pass through the white noren curtain. Enjoy seasonal limited matcha parfaits and plates, including the “Itoh Kyuemon Parfait”, made with plenty of traditional stone-milled matcha. Zenzai, ice cream and anmitsu are also served. Kakigori (shaved ice) and kuzu-yu are seasonal.",
       "address": "19-3 Todo Aramaki, Uji, Kyoto 611-0013",
       "access": "About 5 min walk from Uji Station (Keihan Uji Line)\nAbout 15 min walk from Uji Station (JR Nara Line)",
       "business_hours": "Weekdays: 10:00–17:30 (L.O. 17:00) Sat & Sun: 10:00–18:00 (L.O. 17:30)",
@@ -64,7 +64,7 @@
     },
     "en": {
       "name": "Itoh Kyuemon Gion-Shijo Store & Café",
-      "description": "Founded in 1834. The aroma of tea greets you as you pass through the white noren curtain. Enjoy seasonal limited matcha parfaits and plates, including the “Itoh Kyuemon Parfait”, made with plenty of traditional stone-milled matcha. Zenzai, ice cream and anmitsu are also served. Kakigori (shaved ice) and kuzu-yu are seasonal.",
+      "description": "Founded in 1832. The aroma of tea greets you as you pass through the white noren curtain. Enjoy seasonal limited matcha parfaits and plates, including the “Itoh Kyuemon Parfait”, made with plenty of traditional stone-milled matcha. Zenzai, ice cream and anmitsu are also served. Kakigori (shaved ice) and kuzu-yu are seasonal.",
       "address": "586 Gion-machi Minamigawa, Higashiyama-ku, Kyoto 605-0074",
       "access": "1 min walk from Exit 6 of Gion-Shijo Station (Keihan)\nAbout 4 min walk from Exit 1 of Kawaramachi Station (Hankyu)",
       "business_hours": "Weekdays: 11:00–17:00 (L.O. 16:30) Sat & Sun: 11:00–17:30 (L.O. 17:00)",
@@ -113,7 +113,7 @@
     "en": {
       "name": "Saryo Suisen Karasuma Oike Store",
       "description": "A Japanese-style café and sweets shop from Kyoto specializing in Uji matcha, built around the idea of enjoying “the noble green color, aroma and flavor that only carefully selected Uji matcha has”. Try its matcha warabi mochi and parfaits.",
-      "address": "1F Karasuma Oike Medical Mall, 461 Kanefuki-cho, Ryogaemachi-dori Oshikoji-agaru, Nakagyo-ku, Kyoto 604-0846",
+      "address": "1F Karasuma Oike Medical Mall, 461 Kinbuki-cho, Ryogaemachi-dori Oshikoji-agaru, Nakagyo-ku, Kyoto 604-0846",
       "access": "5 min walk from Exit 2 of Karasuma Oike Station (Karasuma Subway Line)",
       "business_hours": "10:30–18:00 (L.O. 17:30)",
       "holiday": "Irregular"
@@ -233,7 +233,7 @@
     "en": {
       "name": "Chasho Shimizu Ippoen Cafe",
       "description": "The café of a tea wholesaler founded in 1945. Enjoy kakigori (shaved ice) topped with matcha espuma, and parfaits, made with plenty of premium matcha.",
-      "address": "665 Hongawara-cho, Higashiyama-ku, Kyoto 605-0963",
+      "address": "665 Honkawara-cho, Higashiyama-ku, Kyoto 605-0963",
       "access": "9 min walk east along Shichijo-dori from Shichijo Station (Keihan Main Line)",
       "business_hours": "11:00–17:00 (L.O.)",
       "holiday": "Mondays (open on national holidays), year-end and New Year"
@@ -615,7 +615,7 @@
       "holiday": "月曜日（祝日の場合は振替）12月26日〜1月1日はお休み"
     },
     "en": {
-      "name": "Souffle & Cafe Corner Chatei",
+      "name": "Souffle & Cafe Corner Satei",
       "description": "A soufflé specialty shop that bakes to order, with six or seven kinds including seasonal ones. You can have a soufflé with matcha kneaded into the batter, topped with matcha and sweet bean sauce.",
       "address": "71 Okazaki Nishitenno-cho, Sakyo-ku, Kyoto 606-8341",
       "access": "15 min walk from Higashiyama Station (Tozai Subway Line)\n5 min walk from the “Okazaki Park / Art Museum / Heian Jingu-mae” or “Kumano Jinja-mae” city bus stop",
@@ -665,7 +665,7 @@
     "en": {
       "name": "Higashiyama Saryo",
       "description": "A sweets parlor specializing in Uji tea, using plenty of high-quality genuine Uji tea with a wonderful flavor. Enjoy all-matcha sets, parfaits and anmitsu.",
-      "address": "448 Gojobashi Higashi 4-chome, Higashiyama-ku, Kyoto 605-0846",
+      "address": "448 Gojohashi-higashi 4-chome, Higashiyama-ku, Kyoto 605-0846",
       "access": "About 7 min walk from Kiyomizu-Gojo Station (Keihan Main Line)",
       "business_hours": "11:00–17:00 (L.O. 16:30)",
       "holiday": "Wednesdays"
@@ -809,7 +809,7 @@
     "en": {
       "name": "Salon de KANBAYASHI Kanbayashi Shunsho Honten",
       "description": "A salon where you can brew gyokuro and sencha yourself in a teapot, using teas selected by Kanbayashi Shunsho Honten, a Uji tea merchant in Kyoto with 450 years of history. Enjoy the patissier’s handmade matcha gateau chocolat or afternoon tea.",
-      "address": "Inside AKAGANE RESORT KYOTO HIGASHIYAMA 1925, 400-1, Shimogawara-dori Kodaiji Tonomae-agaru, Higashiyama-ku, Kyoto 605-0828",
+      "address": "Inside AKAGANE RESORT KYOTO HIGASHIYAMA 1925, 400-1 Kinen-cho, Shimogawara-dori Kodaiji Tonomae-agaru, Higashiyama-ku, Kyoto 605-0828",
       "access": "12 min walk from Gion-Shijo Station (Keihan)\n15 min walk from Kawaramachi Station (Hankyu Kyoto Line)",
       "business_hours": "11:30–17:00",
       "holiday": "Tuesdays; irregular on weekends and holidays"
@@ -1097,7 +1097,7 @@
     "en": {
       "name": "Sasaya Iori Bettei",
       "description": "A café by a long-established Japanese confectioner founded in 1716, very convenient as it is linked to the station by a passage. Enjoy beautiful parfaits, afternoon tea and kakigori (shaved ice).",
-      "address": "1F Hotel Emion Kyoto, 20-4 Suzaku Donokuchi-cho, Shimogyo-ku, Kyoto 600-8842",
+      "address": "1F Hotel Emion Kyoto, 20-4 Sujaku Donokuchi-cho, Shimogyo-ku, Kyoto 600-8842",
       "access": "2 min walk by connecting passage from Umekoji-Kyotonishi Station (JR Sagano Line)",
       "business_hours": "11:00–18:00; café last order: food 15:00, other items 17:30",
       "holiday": "Open every day"
