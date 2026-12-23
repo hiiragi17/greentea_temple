@@ -36,8 +36,11 @@ GitHub の Actions タブにある **Translations** を `main` で手動実行�
 
 1. `mode: export` で実行し、成果物 `translations` をダウンロードする（英語欄が空の項目が入っている。保持は 7 日）
 2. AI に下訳を作ってもらい、`db/translations/translations.json` として保存し、PR を作って `main` にマージする
-3. `mode: check`（既定）で実行し、ログで更新とスキップの件数・項目を確認する（DB は書き換わらない）
-4. `mode: apply` で実行して書き込む
+3. `mode: check`（既定）で実行し、ログで更新とスキップの件数・項目と、最後に出る**確認コード**を控える（DB は書き換わらない）
+4. `mode: apply` を選び、`confirm` に確認コードを入れて実行し、書き込む
+
+check の後で下訳や DB が変わり、書き込む内容が違ってくると、apply は何も書き込まずに失敗する。check からやり直す。
+`overwrite` は check と apply で同じ指定にする。
 
 - `en` が空の項目は取り込まない
 - 英語が入力済みの欄は上書きしない（上書きするときは `overwrite` にチェックする）
@@ -51,5 +54,6 @@ GitHub の Actions タブにある **Translations** を `main` で手動実行�
 ```bash
 bin/rails translations:export OUT=tmp/translations.json
 bin/rails translations:import FILE=tmp/translations.json          # 確認のみ
-bin/rails translations:import FILE=tmp/translations.json APPLY=1  # 書き込む（OVERWRITE=1 で上書き）
+# 書き込む。CONFIRM には確認のみの実行で出た確認コードを指定する（OVERWRITE=1 で上書き）
+bin/rails translations:import FILE=tmp/translations.json APPLY=1 CONFIRM=<確認コード>
 ```

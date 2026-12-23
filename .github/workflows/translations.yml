@@ -19,6 +19,10 @@ on:
         required: false
         type: boolean
         default: false
+      confirm:
+        description: "apply のみ必須: check のログに出た確認コード"
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -54,6 +58,7 @@ jobs:
           RAILS_MASTER_KEY: ${{ secrets.RAILS_MASTER_KEY }}
           MODE: ${{ inputs.mode }}
           OVERWRITE_INPUT: ${{ inputs.overwrite }}
+          CONFIRM: ${{ inputs.confirm }}
         run: |
           # 空文字の SECRET_KEY_BASE は credentials より優先されて起動に失敗する
           [ -n "${SECRET_KEY_BASE}" ] || unset SECRET_KEY_BASE

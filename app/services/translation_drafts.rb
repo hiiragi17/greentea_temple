@@ -9,7 +9,10 @@ class TranslationDrafts
     'areas' => [Area, %w[name]]
   }.freeze
 
-  Result = Struct.new(:updates, :skipped, keyword_init: true)
+  Result = Struct.new(:updates, :skipped, :code, keyword_init: true)
+
+  # apply で指定した確認コードが、いま書き込もうとしている内容と合わない。
+  class UnconfirmedError < StandardError; end
 
   # 日本語があって英語が空の欄を持つレコードだけを返す。
   def self.export
@@ -35,15 +38,23 @@ class TranslationDrafts
 
   # apply: false（既定）は DB を書き換えず、何が起きるかだけを返す。
   # overwrite: false（既定）は、管理画面で直した英語を上書きしない。
-  def initialize(entries, apply: false, overwrite: false)
+  # confirm: check が出した確認コード。apply では、書き込む内容が check の時と同じでなければ中止する。
+  def initialize(entries, apply: false, overwrite: false, confirm: nil)
     @entries = entries
     @apply = apply
     @overwrite = overwrite
+    @confirm = confirm
   end
 
   def import
     @result = Result.new(updates: [], skipped: [])
-    ActiveRecord::Base.transaction { @entries.each { |entry| import_entry(entry) } }
+    @plan = []
+    ActiveRecord::Base.transaction do
+      @entries.each { |entry| import_entry(entry) }
+      @result.code = Digest::SHA256.hexdigest(@plan.to_json).first(12)
+      # 例外でトランザクションごと取り消す。
+      verify_code! if @apply
+    end
     @result
   end
 
@@ -63,8 +74,17 @@ class TranslationDrafts
     # 確認のみでも検証し、書き込みで失敗するレコードを先に見つける。
     record.assign_attributes(changes)
     record.validate!
+    # 確認コードの元。上書きでは、消える側の英語が変わっても気づけるように前の値も含める。
+    @plan << [label, changes.keys.index_with { |key| record.changes[key] }]
     record.save! if @apply
     @result.updates << [label, changes]
+  end
+
+  def verify_code!
+    return if @confirm == @result.code
+
+    raise UnconfirmedError, '書き込む内容が check で確認したものと一致しないため、中止しました。' \
+                            'check をやり直し、内容を確認してから、表示された確認コードを指定してください'
   end
 
   def changes_for(label, record, fields, entry)
