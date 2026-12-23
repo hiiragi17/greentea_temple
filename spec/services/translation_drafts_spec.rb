@@ -56,6 +56,15 @@ RSpec.describe TranslationDrafts do
       expect(genre.reload.name_en).to be_nil
     end
 
+    it 'skips repeated entries the same way in check and apply' do
+      entries = [entry, entry(draft: 'Sundae', id: genre.id.to_s)]
+
+      result = apply!(entries, overwrite: true)
+
+      expect(result.skipped.size).to eq(1)
+      expect(genre.reload.name_en).to eq('Parfait')
+    end
+
     it 'refuses drafts that differ from the checked ones' do
       code = described_class.new([entry]).import.code
 

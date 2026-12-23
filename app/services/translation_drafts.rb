@@ -49,6 +49,7 @@ class TranslationDrafts
   def import
     @result = Result.new(updates: [], skipped: [])
     @plan = []
+    @seen = Set.new
     ActiveRecord::Base.transaction do
       @entries.each { |entry| import_entry(entry) }
       @result.code = Digest::SHA256.hexdigest(@plan.to_json).first(12)
@@ -63,14 +64,15 @@ class TranslationDrafts
   def import_entry(entry)
     label = "#{entry['type']}##{entry['id']}"
     model, fields = TARGETS[entry['type']]
-    # 行ロックを取ってから判定し、判定から書き込みまでの間に他の更新が入らないようにする。
-    scope = @apply ? model&.lock : model
-    record = scope&.find_by(id: entry['id'])
+    record = find_record(model, entry['id'])
     return skip(label, 'レコードがありません') unless record
+    return skip(label, '同じ対象が重複しています') if @seen.include?(record)
 
     changes = changes_for(label, record, fields, entry)
     return if changes.empty?
 
+    # check は保存しないため、同じ対象をもう一度扱うと apply と判定がずれて確認コードが合わなくなる。
+    @seen << record
     # 確認のみでも検証し、書き込みで失敗するレコードを先に見つける。
     record.assign_attributes(changes)
     record.validate!
@@ -85,6 +87,12 @@ class TranslationDrafts
 
     raise UnconfirmedError, '書き込む内容が check で確認したものと一致しないため、中止しました。' \
                             'check をやり直し、内容を確認してから、表示された確認コードを指定してください'
+  end
+
+  # 行ロックを取ってから判定し、判定から書き込みまでの間に他の更新が入らないようにする。
+  def find_record(model, id)
+    scope = @apply ? model&.lock : model
+    scope&.find_by(id: id)
   end
 
   def changes_for(label, record, fields, entry)
