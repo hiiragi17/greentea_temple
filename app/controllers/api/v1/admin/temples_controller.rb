@@ -4,6 +4,11 @@ module Api
       class TemplesController < BaseController
         include NearbySpotLookup
 
+        # 編集フォーム用。公開の詳細と違い、日本語の列と *_en 列を両方そのまま返す。
+        def show
+          render_temple(Temple.find(params[:id]))
+        end
+
         def create
           temple = Temple.new(temple_params)
           if temple.save
@@ -40,7 +45,7 @@ module Api
           )
         end
 
-        # 作成・更新の戻りは読み取り系の詳細契約（TempleDetailSerializer）に *_en 列を足した形にする。
+        # 取得・作成・更新の戻りは読み取り系の詳細契約（TempleDetailSerializer）に *_en 列を足した形にする。
         def render_temple(temple, status: :ok)
           render_resource(
             temple,

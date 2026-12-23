@@ -33,6 +33,33 @@ RSpec.describe 'Api::V1::Admin English columns', type: :request do
         expect(record.reload).to have_attributes(name_en: 'Renamed', holiday_en: 'Mondays')
       end
 
+      it 'returns both languages unchanged from the admin detail, whatever the locale' do
+        record = create(spot, name: '日本語の名前', **english)
+
+        get "/api/v1/admin/#{spot}s/#{record.id}?locale=en", headers: headers
+
+        expect(response).to have_http_status(:ok)
+        expect(response.parsed_body[spot.to_s]).to include(english.stringify_keys.merge('name' => '日本語の名前'))
+      end
+
+      it 'rejects the admin detail without an admin token' do
+        record = create(spot)
+        general = User.create!(name: '一般', role: :general)
+
+        get "/api/v1/admin/#{spot}s/#{record.id}"
+        expect(response).to have_http_status(:unauthorized)
+
+        get "/api/v1/admin/#{spot}s/#{record.id}",
+            headers: { 'Authorization' => "Bearer #{JwtService.encode({ user_id: general.id })}" }
+        expect(response).to have_http_status(:forbidden)
+      end
+
+      it 'returns 404 for a missing record' do
+        get "/api/v1/admin/#{spot}s/0", headers: headers
+
+        expect(response).to have_http_status(:not_found)
+      end
+
       it 'does not expose them on the public detail API' do
         record = create(spot, **english)
 
