@@ -2991,12 +2991,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Kyoto Kumano Shrine",
+      "description": "An old shrine of the Kumano faith in Kyoto, said to have been opened in 811 by Nichien, a Shugendo priest, who brought the Kumano deity from Kumano in Kii Province. It was deeply revered by the retired Emperor Shirakawa, who made repeated pilgrimages to Kumano, and is counted as one of the “Three Kumano Shrines of Kyoto”. It is known for Setsubun and for items connected with the three-legged crow Yatagarasu given out at the shrine, and has close ties with nearby Shogoin. It is revered for matchmaking and recovery from illness.",
+      "address": "Shogoin Sanno-cho, Sakyo-ku, Kyoto",
+      "access": "About 5 min walk east from Jingu-marutamachi Station (Keihan)\nAbout 1 min walk from the Kumano Jinja-mae city bus stop",
+      "business_hours": "Jan 1 – Feb 15: open 7:00–17:00, reception 9:00–17:00\nFeb 16 – Dec 31: open 7:00–16:00, reception 9:00–16:00",
+      "holiday": "-"
     }
   },
   {
@@ -3015,12 +3015,12 @@
       "holiday": "無し"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Kumano Nyakuoji Shrine",
+      "description": "It is said to have begun in 1160 when the retired Emperor Go-Shirakawa brought the Nyakuoji deity from Kumano in Kii Province as the guardian of Zenrin-ji (Eikando). It is one of the “Three Kumano Shrines of Kyoto”. Only this shrine remained after the separation of Shinto and Buddhism in the Meiji era. It enshrines a statue of the god Ebisu said to date from the Muromachi period. Standing at the southern end of the Philosopher's Path, it is popular for its cherry blossoms and autumn leaves. Behind the grounds is a path leading to the grave of Niijima Jo, founder of Doshisha.",
+      "address": "2 Nyakuoji-cho, Sakyo-ku, Kyoto",
+      "access": "About 10 min walk from the Nanzenji Eikando-mae city bus stop\nAbout 10 min walk from the Higashitenno-cho city bus stop",
+      "business_hours": "Grounds: open all day\nShrine office: 9:00–17:00",
+      "holiday": "None"
     }
   },
   {
@@ -3039,12 +3039,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Kurama-dera Temple",
+      "description": "A temple on the middle slopes of Mount Kurama, formerly of the Tendai sect and now the head temple of Kurama Kokyo. It is said to have begun in 770 when Gantei, a leading disciple of Ganjin, climbed Mount Kurama following a dream and enshrined Bishamonten. The principal object of worship is “Sonten”, a unity of the Thousand-Armed Kannon, Bishamonten and Goho Maoson. It is famous as the place where Ushiwakamaru (Minamoto no Yoshitsune) trained and for the legend of the Kurama tengu. It is also known for the Wesak Full Moon Festival in May.",
+      "address": "1074 Kurama Honmachi, Sakyo-ku, Kyoto",
+      "access": "Get off at Kurama (Eizan Railway or Kyoto Bus)",
+      "business_hours": "Main hall doors open 9:00–16:15\nReihoden museum 9:00–16:00",
+      "holiday": "-"
     }
   },
   {
@@ -3063,12 +3063,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Kurumazaki Shrine",
+      "description": "A shrine to Kiyohara no Yorinari, a Confucian scholar of the late Heian period. It is said to have begun at the mausoleum of Yorinari, who was outstanding in learning and practical affairs and was highly valued by Kujo Kanezane. It is said that the name “Kurumazaki” (broken carriage) and a divine title were granted after Emperor Go-Saga's ox carriage would not move in front of the shrine during an imperial visit. Because Yorinari never broke a promise, the shrine is revered for business prosperity and fortune with money. Its subsidiary Geino Shrine is revered for progress in the performing arts, and many entertainers dedicate vermilion fence boards there.",
+      "address": "23 Saga Asahi-cho, Ukyo-ku, Kyoto",
+      "access": "About 1 min walk from Kurumazaki-jinja Station (Keifuku Railway)\nAbout 1 min walk from the Kurumazaki Jinja-mae stop (city bus / Kyoto Bus)",
+      "business_hours": "9:30–17:00",
+      "holiday": "None"
     }
   },
   {
@@ -3087,12 +3087,12 @@
       "holiday": "1月2日（法要のある時は、年に1、2回）"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Keishun-in Temple",
+      "description": "A sub-temple of Myoshin-ji, founded in 1598 as “Kensho-in” by Tsuda Hidenori, the second son of Oda Nobutada. Later Ishiko Sadamasa, a powerful family head of Mino Province, developed the buildings and renamed it “Keishun-in” after his father's posthumous Buddhist name. The sliding door paintings of the Hojo are said to be by Kano Sansetsu. It has four gardens named “Purity”, “Wabi”, “Contemplation” and “Suchness”, of which the tea garden, the “Garden of Wabi”, is especially known.",
+      "address": "11 Hanazono Teranonaka-cho, Ukyo-ku, Kyoto",
+      "access": "About 20 min walk from JR Hanazono Station\nAbout 5 min walk from the Myoshinji Kitamon-mae or Myoshinji-mae city bus stop\nAbout 10 min walk from the Myoshinji-mae Kyoto Bus stop",
+      "business_hours": "9:00–17:00 (until 16:30 in winter)",
+      "holiday": "January 2 (once or twice a year when there is a memorial service)"
     }
   },
   {
@@ -3111,12 +3111,12 @@
       "holiday": "なし"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Keko-ji Temple",
+      "description": "A Nichiren sect temple founded in 1583 as the retirement residence of Nichigyo, a priest of Myoken-ji. Its principal object of worship is the Ten Worlds Mandala. Its statue of Bishamonten is said to have been carved from the same tree by the same maker as the one at Kurama-dera, and to have been donated by Toyotomi Hideyoshi, who had worshipped it at Fushimi Castle. The grounds have the “Shigure-matsu” pine said to have been planted by Hideyoshi and the “five-colored camellia” with flowers of five colors, which was counted among the “Seven Wonders of Demizu”.",
+      "address": "331 Shichiban-cho, Demizu-dori Rokkenmachi Nishi-iru, Kamigyo-ku, Kyoto",
+      "access": "About 2 min walk from the Senbon Demizu city bus stop\nAbout 10 min walk north from Nijo Station (Tozai Subway Line)",
+      "business_hours": "9:00–15:00",
+      "holiday": "None"
     }
   },
   {
@@ -3135,12 +3135,12 @@
       "holiday": "なし"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Kegon-ji Temple (Suzumushi-dera)",
+      "description": "A Rinzai Zen temple whose principal image is Dainichi Nyorai. It is commonly called “Suzumushi-dera” (Bell Cricket Temple) because bell crickets are raised there all year round. It is well known for its garden of various kinds of bamboo, the “Kofuku Jizo” (Jizo of Happiness), who wears straw sandals and is said to grant just one wish, and the tea and sweets served to visitors along with the priests' “bell cricket sermons”. It is also known as a successful example of a Kyoto temple that has been especially active in attracting visitors.",
+      "address": "31 Matsumuro Jike-cho, Nishikyo-ku, Kyoto",
+      "access": "About 10 min walk from Matsuo-taisha Station (Hankyu Arashiyama Line)\nAbout 5 min walk from the Kokedera-michi city bus stop\nAbout 3 min walk from the Kokedera Suzumushidera Kyoto Bus stop",
+      "business_hours": "9:00–16:30",
+      "holiday": "None"
     }
   },
   {
@@ -3159,12 +3159,12 @@
       "holiday": "無休（法要行事のあるときは拝観中止の時間あり）"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Genko-an Temple",
+      "description": "A Soto Zen temple in Takagamine, with the full name Takagamine-san Hojurin Genko-an. It was founded in 1346 by Tetto Kokushi, the second abbot of Daitoku-ji, and in 1694 Zen master Manzan Dohaku of Daijo-ji in Kaga revived it and changed it to the Soto sect. It is known for the views of the garden through the round “Window of Enlightenment” and the square “Window of Confusion” in the main hall, and is popular for its autumn leaves. The ceiling is a “blood ceiling” said to be a remnant of Fushimi Castle.",
+      "address": "47 Takagamine Kita Takagamine-cho, Kita-ku, Kyoto",
+      "access": "About 1 min walk from the Takagamine Genkoan-mae city bus stop (Kita routes 1 and 6)",
+      "business_hours": "9:00–17:00 (last entry 16:30)",
+      "holiday": "None (viewing may be suspended during memorial services)"
     }
   },
   {
@@ -3183,12 +3183,12 @@
       "holiday": "4/19、4/20、6/4、6/5その他法要で休止日有"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Kennin-ji Temple",
+      "description": "The head temple of the Kenninji branch of Rinzai Zen and the oldest Zen temple in Kyoto. It was founded in 1202 on land donated by the Kamakura shogun Minamoto no Yoriie, with Zen master Eisai, who brought tea seeds back from Song China, as its founding priest. At first it was a place for studying three schools, Tendai, esoteric Buddhism and Zen, and later became a purely Zen temple. It is known for the National Treasure screens “Wind God and Thunder God” by Tawaraya Sotatsu, the twin dragons painted on the ceiling of the Dharma Hall and its dry landscape gardens.",
+      "address": "584 Komatsu-cho, Yamatooji-dori Shijo-sagaru, Higashiyama-ku, Kyoto",
+      "access": "Get off at Gion-Shijo Station (Keihan)\nGet off at the Shijo Keihan-mae or Higashiyama Yasui city bus stop",
+      "business_hours": "10:00–17:00 (last entry 16:30)",
+      "holiday": "Closed April 19, April 20, June 4, June 5 and other days for memorial services"
     }
   },
   {
@@ -3207,12 +3207,12 @@
       "holiday": "なし"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Myoman-ji Temple",
+      "description": "The head temple of the Kempon Hokke sect, located in Iwakura. It was opened in the period of the Northern and Southern Courts by the priest Nichiju, originally a Tendai monk who converted. It is known for owning the bell of Dojo-ji, famous from the legend of Anchin and Kiyohime, which is said to have been moved from Dojo-ji in Kii Province. A highlight is the dry landscape “Snow Garden”, which takes Mount Hiei as borrowed scenery and is said to depict the charm of a snow-covered landscape. A stupa modeled on the great tower of Bodh Gaya in India towers here.",
+      "address": "91 Iwakura Hataeda-cho, Sakyo-ku, Kyoto",
+      "access": "5 min walk from Kino Station (Eizan Railway)\nNear the Hataeda (Myomanji) Kyoto Bus stop\n20 min walk from Kokusaikaikan subway station",
+      "business_hours": "6:00–17:00\nMain residence and exhibition room reception 9:00–16:00",
+      "holiday": "None"
     }
   },
   {
@@ -3231,12 +3231,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Koizuka Jozen-ji Temple",
+      "description": "Its formal name is Ekozan Jozen-ji, a branch temple of Eikando, the head temple of the Seizan Zenrinji branch of Jodo Buddhism. The temple is said to have been founded by the priest Mongaku in 1182 (Juei 1), in the Heian period. It is known as the “Toba Jizo”, one of the temples of the Kyoto Six Jizo pilgrimage. The Kannon Hall enshrines an Eleven-Headed Kannon said to date from the 9th–10th century (a Kyoto City Designated Cultural Property). It is called “Koizuka Jozen-ji” because it has the “Koizuka” (Mound of Love), a five-ringed stone pagoda said to be the grave of Lady Kesa's head.",
+      "address": "93 Kamitoba Iwanomoto-cho, Minami-ku, Kyoto",
+      "access": "Get off at the Jizo-mae stop (city bus 18)",
+      "business_hours": "9:00–16:00",
+      "holiday": "-"
     }
   },
   {
@@ -3255,12 +3255,12 @@
       "holiday": "11/10～11/13"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Koetsu-ji Temple",
+      "description": "A Nichiren sect temple in Takagamine. It began in 1615, when the artist Hon'ami Koetsu received this land from Tokugawa Ieyasu, moved here with his family and craftsmen and ran the artists' village “Koetsu Village”. After Koetsu's death his residence was turned into a temple. Seven tea rooms, including Taikyo-an, are dotted around the grounds, and it is famous for the “Koetsu fence” of diagonally woven bamboo. The approach lined with autumn leaves, with the three Takagamine hills as borrowed scenery, is especially beautiful.",
+      "address": "29 Takagamine Koetsu-cho, Kita-ku, Kyoto",
+      "access": "About 3 min walk from the Genkoan-mae city bus stop",
+      "business_hours": "8:00–17:00 (8:30–17:00 during the autumn leaves season)",
+      "holiday": "November 10–13"
     }
   },
   {
@@ -3279,12 +3279,12 @@
       "holiday": "無休但し、案内に関しては事前申込"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Kosho-ji Temple",
+      "description": "The head temple of the Kosho branch of Jodo Shinshu, next to the south side of Nishi Hongan-ji. It is said to have originated in a hall opened by Shinran when he returned to Kyoto in 1212 after being pardoned from exile in Echigo. In the Muromachi period it split from Bukko-ji and joined Hongan-ji, and later became independent as the head temple of its own branch. The Amida Hall and Goei Hall stand side by side in its spacious grounds, and its calm frontage on Horikawa Shichijo welcomes worshippers together with Nishi Hongan-ji.",
+      "address": "70 Hanazono-cho, Horikawa-dori Shichijo-agaru, Shimogyo-ku, Kyoto",
+      "access": "Near the Shichijo Horikawa or Nishi Honganji-mae city bus stop (routes 9, 28, 75)",
+      "business_hours": "6:00–17:00 (reception 9:00–17:00)",
+      "holiday": "None (guided visits require advance application)"
     }
   },
   {
@@ -3303,12 +3303,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Kodai-ji Temple",
+      "description": "A temple of the Kenninji branch of Rinzai Zen, founded in 1606 by Kita-no-Mandokoro (Nene), the principal wife of Toyotomi Hideyoshi, to pray for his repose. The temple name comes from “Kodai-in”, the name she took after becoming a nun. Magnificent buildings were erected with the help of Tokugawa Ieyasu. The mausoleum enshrining Hideyoshi and Kita-no-Mandokoro is decorated with lavish maki-e lacquer known as “Kodai-ji maki-e”, and the temple is famous for the Kasatei and Shiguretei tea houses, the Garyo Pond garden and its cherry blossom and autumn leaf illuminations.",
+      "address": "526 Shimokawara-cho, Kodaiji, Higashiyama-ku, Kyoto",
+      "access": "About 15 min walk from Gion-Shijo Station (Keihan)\nAbout 20 min walk from Kyoto-Kawaramachi Station (Hankyu)\nAbout 7 min walk from the Higashiyama Yasui city bus stop",
+      "business_hours": "9:00–17:00 (until 21:30 during special night viewing periods)",
+      "holiday": "None"
     }
   },
   {
@@ -3327,12 +3327,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Kamo Mioya Shrine (Shimogamo Shrine)",
+      "description": "One of the oldest shrines in Kyoto, the first-ranked shrine of Yamashiro Province, affectionately called “Shimogamo-san”. It enshrines Kamo Taketsunumi-no-Mikoto, the ancestral deity of the Kamo clan, and his daughter Tamayorihime-no-Mikoto, the mother of the deity of Kamigamo Shrine. Together with Kamigamo Shrine it is known collectively as the Kamo Shrines. The two main halls are National Treasures. Embraced by the Tadasu-no-Mori forest, which retains the vegetation of a primeval forest, it is famous for the Aoi Festival and the foot-soaking ritual (Mitarashi Festival) around the midsummer day of the ox. It is registered as a World Heritage Site.",
+      "address": "59 Shimogamo Izumigawa-cho, Sakyo-ku, Kyoto",
+      "access": "About 10 min walk from Demachiyanagi Station (Keihan)\nAbout 5 min walk from the Shimogamo Jinja-mae city bus stop",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
@@ -3351,12 +3351,12 @@
       "holiday": "なし。10月22日午後のみ休み。"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Heian Jingu Shrine",
+      "description": "A shrine founded in 1895 to commemorate the 1,100th anniversary of the move of the capital to Heian-kyo. It enshrines Emperor Kanmu, who founded Heian-kyo, and Emperor Komei, the last emperor to reside there. The buildings are a reconstruction, at about five-eighths scale, of the Chodo-in, the state compound of Heian-kyo, and the vermilion Daigokuden hall and Otenmon gate present an elegant sight. The large strolling pond garden is known for its cherry blossoms and irises. The shrine is also famous as the stage of the Jidai Festival in October.",
+      "address": "97 Okazaki Nishitenno-cho, Sakyo-ku, Kyoto",
+      "access": "About 3 min walk from the Okazaki Koen Bijutsukan / Heian Jingu-mae city bus stop\n10 min walk from Higashiyama Station (Tozai Subway Line)",
+      "business_hours": "6:00–18:00\nShrine garden: from 8:30; closes at 17:30 from March 1–14 and in October, and at 17:00 from November to February",
+      "holiday": "None (closed only on the afternoon of October 22)"
     }
   },
   {
@@ -3375,12 +3375,12 @@
       "holiday": "なし"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Byodo-in Temple",
+      "description": "In 1052, in the late Heian period, the regent Fujiwara no Yorimichi turned the Uji villa he had inherited from his father Michinaga into a temple. The following year the Amida Hall (Phoenix Hall), housing a seated Amida Nyorai by Jocho (a National Treasure), was completed, and it drew the faith of the nobility as a representation of the Pure Land in this world. It is a precious site where buildings and statues about 1,000 years old survive today, and in 1994 it was registered as part of the World Heritage “Historic Monuments of Ancient Kyoto”. The Phoenix Hall is also known from the 10 yen coin and the 10,000 yen note.",
+      "address": "116 Uji Renge, Uji, Kyoto",
+      "access": "10 min walk from JR Uji Station (Nara Line)\n10 min walk from Uji Station (Keihan Uji Line)",
+      "business_hours": "Phoenix Hall interior: reception 9:00–16:10 (tours from 9:30, every 20 minutes, 30 people each)\nGarden 8:30–17:30 (last entry 17:15)\nHoshokan museum 9:00–17:00 (last entry 16:45)\nAllow about 50 min for the garden and museum",
+      "holiday": "None"
     }
   },
   {
@@ -3399,12 +3399,12 @@
       "holiday": "8月13、14、15日、12月29、30、31日"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Mimuroto-ji Temple",
+      "description": "A special head temple of the Honzan Shugen sect on the middle slopes of Mount Myojo, north of the Uji River, and the 10th temple of the Saigoku 33 Kannon pilgrimage. It is said to have been founded in 770 at the wish of Emperor Konin, and its principal image is a hidden Thousand-Armed Kannon. The present main hall, a double-roofed hip-and-gable building, was rebuilt in the Bunka era, with a three-story pagoda and bell tower to the east. In its 5,000-tsubo garden flowers bloom through the four seasons: about 20,000 azaleas in May, about 10,000 hydrangeas in June, lotuses in summer and autumn leaves in autumn, earning it the names “Temple of Flowers” and “Hydrangea Temple”.",
+      "address": "21 Todo Shigatani, Uji, Kyoto",
+      "access": "15 min walk from Mimurodo Station (Keihan)",
+      "business_hours": "8:30–15:30",
+      "holiday": "August 13, 14, 15 and December 29, 30, 31"
     }
   },
   {
@@ -3423,12 +3423,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Yasaka Shrine",
+      "description": "The head shrine of about 3,000 Gion shrines and shrines to Susanoo-no-Mikoto across Japan, affectionately called “Gion-san”. Its main deity is Susanoo-no-Mikoto, and it is said to have stood here since before the capital moved to Heian-kyo. In the age of the syncretism of Shinto and Buddhism it was called “Gion-sha” or “Gion Kanshin-in”. The Gion Festival, which originated in a ritual to drive away epidemics, is one of Japan's three great festivals, enlivening the whole month of July with processions of floats. The vermilion West Tower Gate is a symbol of Higashiyama.",
+      "address": "625 Gion-machi Kitagawa, Higashiyama-ku, Kyoto",
+      "access": "About 5 min walk from Gion-Shijo Station (Keihan)\nNear the Gion city bus stop\nAbout 10 min walk from Kyoto-Kawaramachi Station (Hankyu)",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
@@ -3447,12 +3447,12 @@
       "holiday": "なし"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Yasui Konpiragu Shrine",
+      "description": "A shrine whose main deity is Emperor Sutoku, famous nationwide for “cutting bad ties and tying good ones”. It is said to have begun as Fuji-dera (Wisteria Temple), built by Fujiwara no Kamatari, who planted wisteria, in the reign of Emperor Tenji, and Emperor Sutoku was enshrined here because he loved this wisteria. Because he renounced all desires in Sanuki, the shrine is revered for cutting bad relationships and forming good ones. Visitors pray by passing through the hole in the “cutting and tying stone” holding a paper charm on which they have written their wish.",
+      "address": "70 Shimobenten-cho, Higashioji-dori Matsubara-agaru, Higashiyama-ku, Kyoto",
+      "access": "About 20 min walk from Gion-Shijo Station (Keihan)\nAbout 3 min walk from the Higashiyama Yasui city bus stop",
+      "business_hours": "Open to visitors all day; amulet office 9:00–17:30",
+      "holiday": "None"
     }
   },
   {
@@ -3471,12 +3471,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Jodo-shu Seizan Fukakusa-ha Nisshozan Houn-ji Temple",
+      "description": "A temple of the Seizan Fukakusa branch of Jodo Buddhism with the mountain name Nisshozan. It was opened in 1591 at Shijo Omiya by the priest Choo Gyokushun, to whom Toyotomi Hideyoshi's mother was devoted. In 1983 it moved to its present site in Nishigamo. The current main hall was completed in 1901 using surplus timber from the construction of the Imperial Messenger Gate of Higashi Hongan-ji. A stone Eleven-Headed Kannon is enshrined in the grounds.",
+      "address": "30-1 Nishigamo Chinjuan-cho, Kita-ku, Kyoto",
+      "access": "Get off at the Jinkoin-mae city bus stop (routes 1, 9, 37) and walk 500 m west from the traffic light, about 7 min",
+      "business_hours": "9:00–17:00",
+      "holiday": "None"
     }
   },
   {
@@ -3495,12 +3495,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Sanjusangendo Temple (Rengeo-in)",
+      "description": "A Buddhist hall of Myoho-in of the Tendai sect, located outside its grounds, formally called the Main Hall of Rengeo-in. It was built in 1164 by Taira no Kiyomori at the wish of the retired Emperor Go-Shirakawa. It is called “Sanjusangendo” because there are thirty-three spaces between the pillars on its front. Inside, centered on the principal image, a seated Thousand-Armed Kannon (a National Treasure), stand row upon row of one thousand standing Thousand-Armed Kannon. It is also known for the New Year archery contest derived from the historic “Toshiya”.",
+      "address": "657 Sanjusangendo Mawari-cho, Higashiyama-ku, Kyoto",
+      "access": "About 7 min walk from Shichijo Station (Keihan)\nNear the Hakubutsukan Sanjusangendo-mae city bus stop",
+      "business_hours": "April 1 – November 15: 8:30–17:00 (last entry 16:30)\nNovember 16 – March 31: 9:00–16:00 (last entry 15:30)",
+      "holiday": "None"
     }
   },
   {
@@ -3519,12 +3519,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Renge-ji Temple (Sakyo-ku)",
+      "description": "A Tendai sect temple in Kamitakano. In the early Edo period, Imaeda Chikayoshi, a chief retainer of the Maeda clan of Kaga, moved an old temple from the city to this site and revived it. It is said that leading cultural figures of the day, including Kano Tan'yu, the Confucian scholar Kinoshita Jun'an and the Obaku Zen master Ingen, helped with the revival. A pond garden fed by water drawn from a tributary of the Takano River spreads out here, and it is also known for the “Renge-ji style lantern”. It is quietly loved for its autumn leaves.",
+      "address": "1 Kamitakano Hachiman-cho, Sakyo-ku, Kyoto",
+      "access": "About 10 min walk from Miyake-Hachiman Station (Eizan Railway)\nAbout 1 min walk from the Kamihashi Kyoto Bus stop",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
@@ -3543,12 +3543,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Rokuon-ji Temple (Kinkaku-ji)",
+      "description": "A temple of the Shokokuji branch of Rinzai Zen and a sub-temple of Shokoku-ji located outside its grounds. Because its shariden, the “Golden Pavilion” (Kinkaku), is so famous, it is commonly called Kinkaku-ji. It was originally the villa of Saionji Kintsune, a court noble of the Kamakura period, which the third Muromachi shogun Ashikaga Yoshimitsu acquired to build his mountain residence “Kitayama-dono”. After Yoshimitsu's death it was named Rokuon-ji after his posthumous Buddhist name. The three-story Golden Pavilion symbolizes Kitayama culture and is registered as a World Heritage Site.",
+      "address": "1 Kinkakuji-cho, Kita-ku, Kyoto",
+      "access": "3 min walk from the Kinkakuji-michi city bus stop",
+      "business_hours": "9:00–17:00 (last entry)",
+      "holiday": "None"
     }
   },
   {
@@ -3567,12 +3567,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Ninna-ji Temple",
+      "description": "The head temple of the Omuro branch of Shingon Buddhism, with the mountain name Ouchiyama, and a World Heritage Site. Emperor Koko vowed to build it in 886, and Emperor Uda, carrying out his wish, completed it in 888 and named the temple after the era. After taking the tonsure, Emperor Uda built his residence, “Omuro”, here, and it came to be called “Omuro Gosho” (Omuro Imperial Palace). From then until the Meiji era, members of the Imperial Family served as its abbots. It is famous for the view of the late-blooming “Omuro cherry trees” and the five-story pagoda, and also appears in “Essays in Idleness” (Tsurezuregusa).",
+      "address": "33 Omuro Ouchi, Ukyo-ku, Kyoto",
+      "access": "About 3 min walk from Omuro-Ninnaji Station (Keifuku Railway)\nNear the Omuro Ninnaji city bus stop",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
@@ -3591,12 +3591,12 @@
       "holiday": "12/28～12/31のみ休。"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Rokudo Chinno-ji Temple",
+      "description": "A temple of the Kenninji branch of Rinzai Zen, affectionately called “Rokudo-san”. The area lay at the entrance to Toribeno, a burial ground of Heian-kyo, and was regarded as the “Rokudo no Tsuji” (Crossroads of the Six Realms), the boundary between this world and the next. The grounds still have the well by which Ono no Takamura, who is said to have served the Court by day and King Enma by night, traveled to the underworld. During “Rokudo Mairi”, held to welcome ancestral spirits at Obon, it is crowded with people calling back the spirits of their forebears.",
+      "address": "595 Komatsu-cho, north side of Matsubara-dori Higashioji Nishi-iru, Higashiyama-ku, Kyoto",
+      "access": "About 20 min walk from Kiyomizu-Gojo or Gion-Shijo Station (Keihan)\nAbout 5 min walk from the Kiyomizu-michi city bus stop",
+      "business_hours": "9:00–16:00",
+      "holiday": "Closed only December 28–31"
     }
   },
   {
@@ -3615,12 +3615,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Rokuharamitsu-ji Temple",
+      "description": "A temple of the Chizan branch of Shingon Buddhism that began in 951, when the priest Kuya, revered as the “saint of the marketplace”, opened it during an epidemic. It is the 17th temple of the Saigoku 33 Kannon pilgrimage. It preserves many treasures from the Heian to Kamakura periods, including the standing statue of Kuya, depicting six Amida Buddhas emerging from his mouth, and a seated statue of Taira no Kiyomori (both Important Cultural Properties), as well as Buddhist statues connected with Unkei and Tankei. It is also known for its Obukucha tea and for the Benzaiten of the Miyako Seven Lucky Gods.",
+      "address": "81-1 Rokuro-cho, 2-chome, Matsubara-dori Yamatooji Higashi-iru, Higashiyama-ku, Kyoto",
+      "access": "About 8 min walk from Kiyomizu-Gojo Station (Keihan)\nAbout 5 min walk from the Kiyomizu-michi city bus stop",
+      "business_hours": "8:00–17:00 (last entry 16:30)",
+      "holiday": "None"
     }
   },
   {
@@ -3639,12 +3639,12 @@
       "holiday": "年中無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Fushimi Inari Taisha Shrine",
+      "description": "The head shrine of the Inari shrines, said to number about 30,000 across Japan, located at the western foot of the sacred Mount Inari. It is said to have been founded in 711, and its faith originates in the worship of the three peaks of Mount Inari as deities themselves. At first it was enshrined as a god of agriculture, and later it came to be widely revered for business prosperity and household safety. The thousands of vermilion torii gates lining the mountain are famous, and the shrine is crowded with worshippers all year round.",
+      "address": "68 Fukakusa Yabunouchi-cho, Fushimi-ku, Kyoto",
+      "access": "Near JR Inari Station\nAbout 7 min walk from the Inari Taisha-mae city bus stop\nAbout 5 min walk from Fushimi-Inari Station (Keihan)",
+      "business_hours": "Grounds never close\nPrayer services 8:30–16:30\nAmulet office 8:30–16:30",
+      "holiday": "Open all year"
     }
   },
   {
@@ -3663,12 +3663,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Jingo-ji Temple",
+      "description": "A temple of Koyasan Shingon Buddhism on the middle slopes of Mount Takao. It originates in Takaosan-ji and Gangan-ji, built by Wake no Kiyomaro, and the two temples were merged in 824 to form Jingo-ji. It is an ancient temple connected with the origins of Shingon Buddhism: Kukai lived here for a time before opening To-ji and Koyasan, and Saicho also lectured on the Lotus Sutra here. The principal image, a standing Yakushi Nyorai, is a National Treasure. It is famous for kawarake-nage (throwing clay discs) overlooking the Kinun Valley and for its autumn leaves.",
+      "address": "5 Umegahata Takao-cho, Ukyo-ku, Kyoto",
+      "access": "About 20 min walk from the Yamashiro Takao JR bus stop\nAbout 20 min walk from the Takao city bus stop",
+      "business_hours": "9:00–16:00",
+      "holiday": "-"
     }
   },
   {
@@ -3687,12 +3687,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Saimyo-ji Temple",
+      "description": "A temple of the Daikakuji branch of Shingon Buddhism on Mount Makino-o in Takao. It is said to have begun in the Tencho era (824–834) as a training hall for the precepts opened by Chisen Daitoku, a leading disciple of Kukai, as a branch of Jingo-ji. It fell into disrepair at the end of the Heian period and was revived in the Kamakura period. Together with Jingo-ji and Kozan-ji across the Kiyotaki River, it is counted among the celebrated temples of “Sanbi” (the three peaks' tails). It still values the spirit of a place of training in the quiet mountains, and is known for its autumn leaves.",
+      "address": "1 Umegahata Makino-o-cho, Ukyo-ku, Kyoto",
+      "access": "Get off at the Makinoo JR bus stop",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
@@ -3711,12 +3711,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Fujinomori Shrine",
+      "description": "An ancient shrine with deep ties to the Imperial Family, founded by Empress Jingu about 1,800 years ago. The main hall was bestowed by Emperor Nakamikado in 1712 (Shotoku 2). It is also known as the birthplace of the Iris Festival (Boys' Day), and today, as a god of victory and horses, it is crowded with people involved in horse racing (owners, jockeys and others) and racing fans. In the two “hydrangea gardens” in the grounds, about 3,500 plants, including western hydrangeas and Annabelle, bloom in profusion.",
+      "address": "609 Fukakusa Toriizaki-cho, Fushimi-ku, Kyoto",
+      "access": "7 min walk from Sumizome Station (Keihan)\n5 min walk from JR Fujinomori Station",
+      "business_hours": "9:00–16:00",
+      "holiday": "None"
     }
   },
   {
@@ -3735,12 +3735,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Shinju-an Temple",
+      "description": "A sub-temple of Daitoku-ji whose founding priest is Ikkyu Sojun, famous for tales of his quick wit. It was founded in the Eikyo era but burned down in the Onin War, and was rebuilt in 1491 with the help of Owa Sorin, a wealthy merchant of Sakai, and others. It preserves the Hojo and a statue of Ikkyu (both Important Cultural Properties), and its sliding door paintings “Landscape” and “Flowers and Birds”, said to be by Soga Jasoku, are among the oldest surviving. It is also known for the Teigyokuken tea room connected with Murata Juko and for its dry landscape garden. It is not normally open to the public.",
+      "address": "52 Murasakino Daitokuji-cho, Kita-ku, Kyoto",
+      "access": "About 10 min walk from the Daitokuji-mae city bus stop",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
@@ -3759,12 +3759,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Fudaraku-ji Temple (Komachi-dera)",
+      "description": "A Tendai sect temple, said to be where Ono no Komachi, celebrated as a peerless beauty, spent her last days, and known as “Komachi-dera” (Komachi Temple). It was founded in 959. In its small main hall, alongside an Amida triad made in the Heian period, is a statue depicting Komachi in her frail old age. The grounds have a memorial tower to Komachi, pampas grass said to have grown from her remains, and a well in which she gazed at her reflection.",
+      "address": "1140 Shizuichi Ichihara-cho, Sakyo-ku, Kyoto",
+      "access": "About 10 min walk from Ichihara Station (Eizan Railway)\nNear the Komachidera Kyoto Bus stop",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
@@ -3783,12 +3783,12 @@
       "holiday": "6月7日～6月8日、開祖忌5月6日宗全忌不定休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Koto-in Temple",
+      "description": "A sub-temple of Daitoku-ji founded in 1601 by Hosokawa Tadaoki (Sansai), one of the seven great disciples of the tea master Rikyu. The Shoko-ken tea room, adjoining the Ihokuken study said to have been moved from Rikyu's residence, is said to be the one used at Hideyoshi's Grand Kitano Tea Ceremony and moved here. The maple-covered approach and garden are famous for their autumn leaves, and at the back of the garden is the grave of Sansai and his wife Hosokawa Gracia. Its treasures include a National Treasure landscape painting by Li Tang.",
+      "address": "73-1 Murasakino Daitokuji-cho, Kita-ku, Kyoto",
+      "access": "About 5 min walk from the Daitokuji or Kenkun Jinja-mae city bus stop",
+      "business_hours": "9:00–16:00 (last entry 15:30)",
+      "holiday": "June 7–8, the founder's memorial day, May 6 (Sozen memorial), and irregular days"
     }
   },
   {
@@ -3807,12 +3807,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Rokusonno Shrine",
+      "description": "It enshrines Minamoto no Tsunemoto, called Rokusonno, a grandson of Emperor Seiwa. It began when Tsunemoto's son Mitsunaka built a mausoleum on the site of the family residence and called it Roku-no-Miya. Later the wife of Minamoto no Sanetomo built a temple here, and the shrine became its guardian shrine. Tsunemoto's gravestone stands behind the main hall, and celebrated waters such as “Mitsunaka's birth water” and “Chigo-no-Mizu” spring in the grounds. Built in the mid-Heian period.",
+      "address": "Corner of Mibu-dori and Hachijo, Minami-ku, Kyoto",
+      "access": "13 min walk from Kyoto Station (JR, Kintetsu Kyoto Line, Karasuma Subway Line)\n1 min walk from the Rokusonno Jinja-mae city bus stop (route 17)",
+      "business_hours": "-",
+      "holiday": "None"
     }
   },
   {
@@ -3831,12 +3831,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Komyo-in Temple",
+      "description": "A sub-temple of Tofuku-ji, founded in 1391 by Kinzan Myosho. Its dry landscape garden, called Hashin-tei, is a celebrated garden with rock groups set among white sand and moss and a triad of stones at the back, created by Shigemori Mirei, a garden designer of the Showa era. From the beautiful harmony of moss and stone it is also called the “Rainbow Moss Temple”. Azaleas and autumn leaves add color, and it is known as a temple where you can quietly enjoy the garden.",
+      "address": "809 Honmachi 15-chome, Higashiyama-ku, Kyoto",
+      "access": "About 10 min walk from Tofukuji Station (JR / Keihan)\nAbout 10 min walk from the Tofukuji bus stop (city bus / Keihan bus)\nAbout 5 min walk from Toba-kaido Station (Keihan)",
+      "business_hours": "About 7:00 to around sunset",
+      "holiday": "None"
     }
   },
   {
@@ -3855,12 +3855,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Koryu-ji Temple",
+      "description": "A temple of the Omuro branch of Shingon Buddhism and one of the oldest in Kyoto, founded in 603 by Hata no Kawakatsu, head of the immigrant Hata clan, with a Buddhist statue granted by Prince Shotoku as its principal image. The principal image, a half-seated Miroku Bosatsu in contemplation, is famous as the first sculpture designated a National Treasure, and is known for its graceful form and gentle smile. The “Ox Festival” in October is one of Kyoto's three great curious festivals. The temple also preserves the Keikyu-in (a National Treasure), an octagonal hall resembling the Yumedono of Horyu-ji.",
+      "address": "32 Uzumasa Hachioka-cho, Ukyo-ku, Kyoto",
+      "access": "About 13 min walk from JR Uzumasa Station\nAbout 1 min walk from the Uzumasa Koryuji-mae stop (city bus or Kyoto Bus)",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
@@ -3879,12 +3879,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Korin-in Temple",
+      "description": "A sub-temple of Daitoku-ji founded in the Daiei era (1521–28) by Hatakeyama Yoshifusa, military governor of Noto, and named Korin-in after his posthumous Buddhist name. It fell into disrepair as the Hatakeyama clan declined, but Maeda Toshiie repaired its roofs in 1581, and it then also became the family temple of the Maeda clan. Highlights are the main hall, front gate and Karamon gate (Important Cultural Properties), which retain their appearance from the time of founding, and the dry landscape Hojo garden restored in the Showa era.",
+      "address": "80 Murasakino Daitokuji-cho, Kita-ku, Kyoto",
+      "access": "5 min walk from the Daitokuji-mae city bus stop",
+      "business_hours": "10:00–16:00",
+      "holiday": "-"
     }
   },
   {
@@ -3903,12 +3903,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Goo Shrine",
+      "description": "A shrine to Wake no Kiyomaro, who advised Emperor Kanmu to move the capital to Heian-kyo and devoted himself to its construction, and his elder sister Wake no Hiromushi, who raised many orphans. It was originally in the grounds of Jingo-ji and was moved to its present site in the Meiji era. From the story that three hundred wild boars appeared and saved Kiyomaro from danger when he was pursued by Dokyo, guardian boars sit here instead of guardian lion-dogs, and it is affectionately called the “Boar Shrine”. It is also deeply revered as a guardian of the legs and lower back.",
+      "address": "385 Okakuen-cho, Karasuma-dori Shimochojamachi-sagaru, Kamigyo-ku, Kyoto",
+      "access": "About 7 min walk from Marutamachi subway station\nNear the Karasuma Shimochojamachi stop (city bus / Kyoto Bus)",
+      "business_hours": "6:00–21:00 (shrine office 9:30–16:30)",
+      "holiday": "None"
     }
   },
   {
@@ -3927,12 +3927,12 @@
       "holiday": "不定休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Gokonomiya Shrine",
+      "description": "An ancient shrine said to have received its name from Emperor Seiwa after fragrant water sprang up in its grounds in the Heian period. Its main deity is Empress Jingu, and Toyotomi Hideyoshi revered it as the guardian deity of Fushimi Castle. Buildings that convey Momoyama culture, such as the main hall and front gate with their richly colored carvings, are designated Important Cultural Properties. The “Gokosui” water that springs here was selected as one of Japan's 100 best waters, and a garden connected with Kobori Enshu remains in front of the Shoin.",
+      "address": "174 Gokogu Monzen-cho, Fushimi-ku, Kyoto",
+      "access": "About 5 min walk from Fushimi-Momoyama Station (Keihan)\nAbout 5 min walk from Momoyamagoryo-mae Station (Kintetsu)\nAbout 1 min walk from the Gokonomiya-mae city bus stop",
+      "business_hours": "9:00–16:00 (last entry 16:00)",
+      "holiday": "Irregular"
     }
   },
   {
@@ -3951,12 +3951,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Gojo-in Temple",
+      "description": "A Tendai sect temple known as “Kiyoshi Kojin”. Its principal image is Sanbo Kojin, worshipped as the god of fire and the kitchen stove, and it is revered for preventing fires and warding off disasters. It is said to have begun in the Hoki era when Prince Kaijo, a son of Emperor Konin, had a vision of Kojin at Mount Kachio in Settsu Province, and was later moved to Kyoto. It was also devoutly revered by the Imperial Family, and it enshrines Fukurokuju, one of the Kyoto Seven Lucky Gods.",
+      "address": "122 Kojin-cho, Kojinguchi-dori Teramachi Higashi-iru, Kamigyo-ku, Kyoto",
+      "access": "About 5 min walk from the Kojinguchi city bus stop",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
@@ -3975,12 +3975,12 @@
       "holiday": "不定休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Gojo Tenjingu Shrine",
+      "description": "One of the oldest shrines in the city, said to have been founded in 794 when Kukai, at the command of Emperor Kanmu, brought the heavenly deities here from Yamato Province. Its main deity is Sukunahikona-no-Mikoto, with Amaterasu Omikami and Onamuchi-no-Mikoto also enshrined, and it has long been revered as a god of agriculture, medicine and protection from misfortune. In the “Chronicle of Yoshitsune” (Gikeiki) it is where Ushiwakamaru and Benkei met, and it is also said to be the origin of the Setsubun picture of the treasure ship. It has long been affectionately called “Tenjin-san”.",
+      "address": "351-2 Tenjinmae-cho, Matsubara-dori Nishinotoin Nishi-iru, Shimogyo-ku, Kyoto",
+      "access": "Get off at the Nishinotoin Matsubara city bus stop (route 50)",
+      "business_hours": "Visiting hours 7:00–18:00",
+      "holiday": "Irregular"
     }
   },
   {
@@ -3999,12 +3999,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Konoshima Nimasu Amaterumitama Shrine (Kaiko-no-Yashiro)",
+      "description": "An ancient shrine in Uzumasa, affectionately known as “Kaiko-no-Yashiro” (Silkworm Shrine). The name comes from the Kokai Shrine in its grounds, which enshrines a deity of sericulture and weaving, and it is regarded as connected with the Hata clan, who developed this area. In the Motomitsu-no-Ike pond west of the main hall stands a rare “three-pillar torii” with three pillars forming an equilateral triangle, counted as one of the “Three Unusual Torii of Kyoto”. Its founding is very old, and it has been revered as the guardian deity of weaving and dyeing.",
+      "address": "Uzumasa Morigahigashi-cho, Ukyo-ku, Kyoto",
+      "access": "About 5 min walk from Uzumasa-Tenjingawa subway station",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
@@ -4023,12 +4023,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Goryo Shrine",
+      "description": "A shrine said to have begun in 794, when the spirit of Emperor Sudo (Crown Prince Sawara), who met a tragic death, was enshrined, and affectionately called “Kami Goryo-san”. Later the spirits of eight people in all, including Imperial Princess Inoe, were enshrined together, and in 863 a goryo-e ritual to drive away epidemics was held by imperial command. It was revered by the Imperial Family and the people of the capital. The “Goryo Forest” in the grounds is known as the place where the Onin War broke out.",
+      "address": "Kamigoryomae-dori Karasuma Higashi-iru, Kamigyo-ku, Kyoto",
+      "access": "About 3 min walk from Kuramaguchi subway station\nAbout 3 min walk from the Karasuma Kuramaguchi city bus stop\nAbout 5 min walk from the Izumoji Tawara-cho city bus stop",
+      "business_hours": "7:00 to sunset",
+      "holiday": "None"
     }
   },
   {
@@ -4047,12 +4047,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Konkai Komyo-ji Temple",
+      "description": "A head temple of the Jodo sect, affectionately called “Kurodani-san”. It is said to be where Honen first built a hermitage after coming down from Mount Hiei in 1175, and is regarded as one of the birthplaces of the Jodo sect. It has a castle-like layout, and at the end of the Edo period Matsudaira Katamori, lord of Aizu and Military Commissioner of Kyoto, set up his headquarters here, making it the place that led to the birth of the Shinsengumi. It is also known for the graves of Aizu retainers and for its autumn leaves.",
+      "address": "121 Kurodani-cho, Sakyo-ku, Kyoto",
+      "access": "About 10 min walk from the Okazaki-michi city bus stop (route 100)\nFrom Marutamachi Station (Karasuma Subway Line), transfer to city bus 93 or 204, get off at Okazaki-michi and walk 10 min",
+      "business_hours": "9:00–16:00",
+      "holiday": "-"
     }
   },
   {
@@ -4071,12 +4071,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Gonjo-ji Temple",
+      "description": "A Soto Zen temple, also said to have been opened by Dogen, the founder of Japanese Soto Zen. Its principal image, a large seated Birushana Buddha of joroku size, is known as the “Great Buddha of Fushimi” and is loved by local people. The temple site is said to be where the residence of Fukakusa no Shosho stood, who kept visiting Ono no Komachi, and the grounds have mounds to the Shosho and to Komachi and the well in which the Shosho gazed at his reflection (the Water of Tears). As a place connected with the legend of Komachi, it has a quiet charm.",
+      "address": "1038 Nishimasuya-cho, Fushimi-ku, Kyoto",
+      "access": "About 2 min walk from Sumizome Station (Keihan)\nGet off at the Sumizome Shimomachi city bus stop (Minami route 8 from Takeda Station)",
+      "business_hours": "10:00–16:30",
+      "holiday": "None"
     }
   },
   {
@@ -4095,12 +4095,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Konchi-in Temple",
+      "description": "A sub-temple of Nanzen-ji. It began when a temple that Ashikaga Yoshimochi built in Kitayama in the Oei era was moved to its present site in 1605 by Ishin Suden, known as the “Black-Robed Chancellor”. It is a temple connected with Suden, who was deeply involved in the politics and diplomacy of the Tokugawa shogunate. It is known for the “Crane and Turtle Garden”, a dry landscape Special Place of Scenic Beauty by Kobori Enshu, its Toshogu Shrine and the Hassoseki tea room (an Important Cultural Property) said to be Enshu's work.",
+      "address": "86-12 Nanzenji Fukuchi-cho, Sakyo-ku, Kyoto",
+      "access": "About 5 min walk from Keage Station (Tozai Subway Line)\nAbout 10 min walk from the Nanzenji Eikando-michi city bus stop",
+      "business_hours": "9:00–17:00 (until 16:30 from December to February)",
+      "holiday": "None"
     }
   },
   {
@@ -4119,12 +4119,12 @@
       "holiday": "12/30～12/31、1/16～2月末日、8/5～8/31"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Konpuku-ji Temple",
+      "description": "A temple of the Nanzenji branch of Rinzai Zen. It is said to have been founded in 864 by the priest Anne, carrying out the wishes of Ennin (Jikaku Daishi), and was later revived by the priest Tesshu. The “Basho-an” hut, where Matsuo Basho became close to Tesshu, fell into ruin and was rebuilt by Yosa Buson and others who admired Basho. The hill behind it has graves and haiku monuments of early modern poets including Buson. It is also known as a temple connected with Murayama Taka, and for its autumn leaves.",
+      "address": "20 Ichijoji Saikata-cho, Sakyo-ku, Kyoto",
+      "access": "About 15 min walk from Ichijoji Station (Eizan Railway)\nAbout 5 min walk from the Ichijoji Sagarimatsu-cho city bus stop",
+      "business_hours": "9:00–17:00 (last entry 16:30)",
+      "holiday": "December 30–31, January 16 to the end of February, August 5–31"
     }
   },
   {
@@ -4143,12 +4143,12 @@
       "holiday": "無休"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Saiin Kasuga Shrine",
+      "description": "It is said to have begun in 833, when Emperor Junna abdicated and moved to Saiin (Junna-in), bringing the deity of Kasuga Taisha in Nara as its guardian. It was deeply revered by the Imperial Family. In particular, from the legend of the “smallpox stone”, that when Imperial Princess Takako, a daughter of Emperor Junna, fell ill with smallpox and prayers were offered, a stone in front of the main hall took on her illness and she recovered, it is revered for healing illness and warding off misfortune.",
+      "address": "61 Saiin Kasuga-cho, Ukyo-ku, Kyoto",
+      "access": "About 3 min walk from Saiin Station (Hankyu / Keifuku)\nAbout 3 min walk from the Nishioji Shijo city bus stop",
+      "business_hours": "Gates always open\nAmulet reception 9:00–18:00",
+      "holiday": "None"
     }
   },
   {
@@ -4167,12 +4167,12 @@
       "holiday": "-"
     },
     "en": {
-      "name": "",
-      "description": "",
-      "address": "",
-      "access": "",
-      "business_hours": "",
-      "holiday": ""
+      "name": "Saiun-ji Temple",
+      "description": "A Jodo sect temple opened in 1596 (Keicho 1). A story is told that around the end of the Edo period the head priest fed and tamed a tanuki (raccoon dog) that lived in the “Shigetsu Forest” on the hill behind. Writers and painters nearby who heard of it came to see, and the master Kyoto potter Takahashi Dohachi donated a ceramic tanuki, after which it became known as the “Tanuki Temple”. Items related to tanuki are still preserved today.",
+      "address": "108 Momoyama-cho Taichoro, Fushimi-ku, Kyoto",
+      "access": "About 3 min walk from Kangetsukyo Station (Keihan)\nAbout 3 min walk from the Kangetsukyo Kitazume city bus stop",
+      "business_hours": "-",
+      "holiday": "-"
     }
   },
   {
